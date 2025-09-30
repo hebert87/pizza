@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: darkred;
+}
+
+main{
+        background-color: white;
+        width: 70%;
+        margin: 0 auto 1rem auto;
+        padding: 0 1rem 2rem 1rem;
+
+}
+header{
+    background-color: gray;
+    padding: 2rem 1rem;
+}
+header img{
+    float: right;
+}
+header h1{
+    color: darkgreen;
+    font-weight:  600%;
+    font-size: 3.5rem;
+}
+#contact{
+    border: none;
+    background-color: darkgreen;
+    color: white;
+    border-radius: .25rem;
+    padding: .5rem .5rem .75rem .75rem;
+    text-decoration: none;
+}
+#tagline{
+    font-size: large;
+    font-weight: bold;
+}
+fieldset{
+    border: 1px solid darkgreen;
+    padding: 1rem;
+    margin-bottom:  1.25rem;
+
+}
+legend{
+    color: darkgreen;
+    font-variant:  small-caps;
+    font-size: 1.5rem;
+    padding-left: 1rem;
+    width: 100%;
+}
